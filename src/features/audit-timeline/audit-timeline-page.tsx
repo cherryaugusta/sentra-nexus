@@ -29,6 +29,16 @@ const timelineEntries = [
     linkedEntity: "case_002",
     details:
       "Recommendation changed from controlled approval path to request-evidence path because evidence was stale."
+  },
+  {
+    at: "2026-04-09T07:14:00Z",
+    entity: "rec_case_002_feedback",
+    actor: "AI evaluation pipeline",
+    origin: "machine",
+    reasonCode: "evaluation_trace_recorded",
+    linkedEntity: "evaluation_case_002",
+    details:
+      "Evaluation metadata captured recommendation confidence, blocked-state cause, and alternative actions for review."
   }
 ];
 
@@ -65,7 +75,7 @@ export function AuditTimelinePage() {
                     <p className="text-xs uppercase tracking-[0.2em] text-accent">{entry.at}</p>
                     <h4 className="text-base font-semibold">{entry.entity}</h4>
                     <p className="text-sm text-muted">
-                      Actor: {entry.actor} · Origin: {entry.origin}
+                      Actor: {entry.actor} - Origin: {entry.origin}
                     </p>
                   </div>
 
@@ -98,8 +108,8 @@ export function AuditTimelinePage() {
           <Panel className="space-y-3">
             <h3 className="text-lg font-semibold">Machine-origin visibility</h3>
             <p className="text-sm text-muted">
-              The audit surface makes AI-origin recommendation changes visible so machine assistance
-              is never hidden inside implementation details.
+              The audit surface makes AI-origin recommendation changes and evaluation traces visible
+              so machine assistance is never hidden inside implementation details.
             </p>
           </Panel>
         </div>
