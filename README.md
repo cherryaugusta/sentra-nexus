@@ -354,13 +354,13 @@ sentra-nexus/
 ### Repository root
 
 ```text
-D:\project-mastery\sentra-nexus
+D:\projects\sentra-nexus
 ```
 
 ### Install dependencies
 
 ```powershell
-Set-Location "D:\project-mastery\sentra-nexus"
+Set-Location "D:\projects\sentra-nexus"
 npm install
 ```
 
