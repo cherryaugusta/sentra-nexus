@@ -9,3 +9,5 @@ storybook-static
 .env.local
 .DS_Store
 *.log
+vite.config.d.ts
+playwright.config.d.ts
