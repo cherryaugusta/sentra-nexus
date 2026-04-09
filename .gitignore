@@ -11,3 +11,6 @@ storybook-static
 *.log
 vite.config.d.ts
 playwright.config.d.ts
+vite.config.js
+playwright.config.js
+*.tsbuildinfo
